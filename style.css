@@ -51,6 +51,38 @@ header nav {
 .button-wrapper-auth button:hover {
     outline: 2px solid #f53855;
     border-radius: 30px;
+    color: #e0030b;
 }
+.hero-wrapper{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.hero-content-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.hero-content-wrapper h1 {
+    font-size: 50px;
+    color: #0b132a;
+    font-weight: 400;
+
+}
+.hero-wrapper img {
+    flex: 1;
+}
+.hero-content-wrapper button {
+    width: 250px;
+    height: 60px;
+    background-color: #F53855;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 10px 15px #f19393;
+    border: 2px solid transparent; 
+    margin-top: 30px;
+}
+
 
 
